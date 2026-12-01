@@ -11,6 +11,7 @@
 
 ## Posts
 
+- [Recall de um lote? O Tally bloqueia o que foi afetado.](https://mzlabs.com.br/tally-na-pratica/2026-12-01-tally-na-pratica/): Tally na Prática, 01/12/2026. Imagine que o fornecedor avisa que um lote entrou em recall. Quem cuida do estoque precisa localizar o lote e impedir que mais material seja retirado.
 - [Cobrança do CT-e veio diferente do combinado?](https://mzlabs.com.br/tally-na-pratica/2026-11-30-tally-na-pratica/): Tally na Prática, 30/11/2026. Conferir um CT-e é ler cobrança por cobrança. Quando um valor não bate, ainda falta entender o motivo e escrever para a transportadora.
 - [A Anthropic nega que o Claude seja treinado para sabotar .](https://mzlabs.com.br/radar-ia/2026-11-30-radar-ia/): Radar IA, 30/11/2026. A Anthropic nega que o Claude seja treinado para sabotar trabalho. E mais 4 notícias de IA para discutir com o seu time.
 - [A NVIDIA abre dados de treino do Nemotron 3.5 Parse.](https://mzlabs.com.br/bancada-ia/2026-11-29-bancada-ia/): Bancada IA, 30/11/2026. A NVIDIA abriu três conjuntos de dados sintéticos usados no treino do Nemotron 3.5 Parse.
