@@ -11,6 +11,7 @@
 
 ## Posts
 
+- [Google começa a liberar controle do treino de IA generativa](https://mzlabs.com.br/radar-ia/2026-12-02-radar-ia/): Radar IA, 02/12/2026. O Google começou a liberar uma opção para manter o histórico da Busca, do Maps e do Shopping e deixar a atividade futura nesses serviços fora do treino de IA generativa.
 - [Precisa de material? Aprova primeiro, cota depois.](https://mzlabs.com.br/tally-na-pratica/2026-12-02-tally-na-pratica/): Tally na Prática, 02/12/2026. A área precisa de material. Primeiro aprova, depois compras cota.
 - [A IBM abre o Granite Docling V2.](https://mzlabs.com.br/bancada-ia/2026-12-01-bancada-ia/): Bancada IA, 01/12/2026. A IBM abriu o Granite Docling V2. Segundo a empresa, os dois modelos transformam uma página em documento estruturado, com tabelas e fórmulas.
 - [Recall de um lote? O Tally bloqueia o que foi afetado.](https://mzlabs.com.br/tally-na-pratica/2026-12-01-tally-na-pratica/): Tally na Prática, 01/12/2026. Imagine que o fornecedor avisa que um lote entrou em recall. Quem cuida do estoque precisa localizar o lote e impedir que mais material seja retirado.
