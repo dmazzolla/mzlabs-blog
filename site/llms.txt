@@ -11,6 +11,7 @@
 
 ## Posts
 
+- [O Meet começa a liberar uma tradução de voz mais rápida.](https://mzlabs.com.br/radar-ia/2026-12-04-radar-ia/): Radar IA, 04/12/2026. O Meet começa a liberar uma tradução de voz mais rápida. O Radar também traz criptografia pós-quântica e checagem de dependências no Copilot.
 - [No Tally, a luva é MAT-00125. Qual é o código dela no ERP?](https://mzlabs.com.br/tally-na-pratica/2026-12-03-tally-na-pratica/): Tally na Prática, 03/12/2026. Na conferência, o time responsável pela integração verifica duas coisas: qual é o código do material no ERP e se houve devolução ao ERP.
 - [A Amazon abriu os pesos do Ergo para tarefas de código.](https://mzlabs.com.br/bancada-ia/2026-12-03-bancada-ia/): Bancada IA, 03/12/2026. A Amazon abriu os pesos do Ergo, um modelo para código e agentes.
 - [Google começa a liberar controle do treino de IA generativa](https://mzlabs.com.br/radar-ia/2026-12-02-radar-ia/): Radar IA, 02/12/2026. O Google começou a liberar uma opção para manter o histórico da Busca, do Maps e do Shopping e deixar a atividade futura nesses serviços fora do treino de IA generativa.
