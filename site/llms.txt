@@ -11,6 +11,7 @@
 
 ## Posts
 
+- [Rua nova no armazém? Os endereços saem de uma vez.](https://mzlabs.com.br/tally-na-pratica/2026-12-05-tally-na-pratica/): Tally na Prática, 05/12/2026. Rua nova no armazém? Os endereços saem todos de uma vez.
 - [Qwen4 consegue ler os campos de um contrato escaneado?](https://mzlabs.com.br/bancada-ia/2026-12-05-bancada-ia/): Bancada IA, 05/12/2026. Seu time digita dados de contratos escaneados? Veja como comparar o Qwen4-35B-A3B com o processo atual. O modelo recebe imagem e texto e tem licença Apache 2.0.
 - [Qual é o limite de gasto com IA em cada processo?](https://mzlabs.com.br/tally-na-pratica/2026-12-04-tally-na-pratica/): Tally na Prática, 04/12/2026. A IA faz a tarefa. Quem segura o custo e quem revisa o resultado?
 - [O Meet começa a liberar uma tradução de voz mais rápida.](https://mzlabs.com.br/radar-ia/2026-12-04-radar-ia/): Radar IA, 04/12/2026. O Meet começa a liberar uma tradução de voz mais rápida. O Radar também traz criptografia pós-quântica e checagem de dependências no Copilot.
