@@ -11,6 +11,7 @@
 
 ## Posts
 
+- [O Forma quer substituir o Blender.](https://mzlabs.com.br/bancada-ia/2026-12-06-bancada-ia/): Bancada IA, 06/12/2026. Segundo o projeto, o Forma pode substituir o Blender sem interface na modelagem 3D feita por agentes de IA. Nesta Bancada IA, o destaque é esse motor aberto. A edição também traz duas rápidas.
 - [A ferramenta saiu. E voltou?](https://mzlabs.com.br/tally-na-pratica/2026-12-06-tally-na-pratica/): Tally na Prática, 06/12/2026. Cenário fictício. A manutenção pede um torquímetro no balcão. Quem atende registra a retirada no Tally. Quando a ferramenta volta, quem recebe registra a devolução.
 - [Rua nova no armazém? Os endereços saem de uma vez.](https://mzlabs.com.br/tally-na-pratica/2026-12-05-tally-na-pratica/): Tally na Prática, 05/12/2026. Rua nova no armazém? Os endereços saem todos de uma vez.
 - [Qwen4 consegue ler os campos de um contrato escaneado?](https://mzlabs.com.br/bancada-ia/2026-12-05-bancada-ia/): Bancada IA, 05/12/2026. Seu time digita dados de contratos escaneados? Veja como comparar o Qwen4-35B-A3B com o processo atual. O modelo recebe imagem e texto e tem licença Apache 2.0.
