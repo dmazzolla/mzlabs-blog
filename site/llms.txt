@@ -11,6 +11,7 @@
 
 ## Posts
 
+- [OpenAI e Anthropic antecipam migração pós-quântica](https://mzlabs.com.br/radar-ia/2026-12-07-radar-ia/): Radar IA, 07/12/2026. OpenAI e Anthropic antecipam a migração dos próprios sistemas para a criptografia pós-quântica. O Google Meet começou a liberar vídeo-resumo das reuniões. E mais 2 notícias de IA.
 - [O Forma quer substituir o Blender.](https://mzlabs.com.br/bancada-ia/2026-12-06-bancada-ia/): Bancada IA, 06/12/2026. Segundo o projeto, o Forma pode substituir o Blender sem interface na modelagem 3D feita por agentes de IA. Nesta Bancada IA, o destaque é esse motor aberto. A edição também traz duas rápidas.
 - [A ferramenta saiu. E voltou?](https://mzlabs.com.br/tally-na-pratica/2026-12-06-tally-na-pratica/): Tally na Prática, 06/12/2026. Cenário fictício. A manutenção pede um torquímetro no balcão. Quem atende registra a retirada no Tally. Quando a ferramenta volta, quem recebe registra a devolução.
 - [Rua nova no armazém? Os endereços saem de uma vez.](https://mzlabs.com.br/tally-na-pratica/2026-12-05-tally-na-pratica/): Tally na Prática, 05/12/2026. Rua nova no armazém? Os endereços saem todos de uma vez.
