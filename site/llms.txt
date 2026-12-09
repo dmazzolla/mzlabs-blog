@@ -11,6 +11,7 @@
 
 ## Posts
 
+- [O Cohere Transcribe 2 transcreve português offline.](https://mzlabs.com.br/bancada-ia/2026-12-08-bancada-ia/): Bancada IA, 08/12/2026. Quer testar transcrição em português para preparar uma ata? Comece com um áudio gravado só para o teste. Antes de aprovar a ata, a pessoa responsável confere nomes, números e decisões ouvindo o áudio.
 - [Preço destoante? O Tally sinaliza.](https://mzlabs.com.br/tally-na-pratica/2026-12-07-tally-na-pratica/): Tally na Prática, 07/12/2026. Um preço destoante no meio da lista. O Tally sinaliza para você conferir.
 - [OpenAI e Anthropic antecipam migração pós-quântica](https://mzlabs.com.br/radar-ia/2026-12-07-radar-ia/): Radar IA, 07/12/2026. OpenAI e Anthropic antecipam a migração dos próprios sistemas para a criptografia pós-quântica. O Google Meet começou a liberar vídeo-resumo das reuniões. E mais 2 notícias de IA.
 - [O Forma quer substituir o Blender.](https://mzlabs.com.br/bancada-ia/2026-12-06-bancada-ia/): Bancada IA, 06/12/2026. Segundo o projeto, o Forma pode substituir o Blender sem interface na modelagem 3D feita por agentes de IA. Nesta Bancada IA, o destaque é esse motor aberto. A edição também traz duas rápidas.
