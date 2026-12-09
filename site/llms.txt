@@ -11,6 +11,7 @@
 
 ## Posts
 
+- [Recebeu a planilha de materiais? Diagnostique a base inteira.](https://mzlabs.com.br/tally-na-pratica/2026-12-09-tally-na-pratica/): Tally na Prática, 09/12/2026. Você recebeu uma planilha de materiais. Numa linha, só está escrito "peça diversa". Em outras, dois nomes parecidos podem ser do mesmo item. Por onde começa a revisão?
 - [Gastos, saving e previsão antes da reunião. No painel do Tally.](https://mzlabs.com.br/tally-na-pratica/2026-12-08-tally-na-pratica/): Tally na Prática, 08/12/2026. Quanto já foi gasto, quanto a negociação poupou e o que está previsto? O gestor consulta no painel executivo do Tally.
 - [O Cohere Transcribe 2 transcreve português offline.](https://mzlabs.com.br/bancada-ia/2026-12-08-bancada-ia/): Bancada IA, 08/12/2026. Quer testar transcrição em português para preparar uma ata? Comece com um áudio gravado só para o teste. Antes de aprovar a ata, a pessoa responsável confere nomes, números e decisões ouvindo o áudio.
 - [Preço destoante? O Tally sinaliza.](https://mzlabs.com.br/tally-na-pratica/2026-12-07-tally-na-pratica/): Tally na Prática, 07/12/2026. Um preço destoante no meio da lista. O Tally sinaliza para você conferir.
