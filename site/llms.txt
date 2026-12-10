@@ -11,6 +11,7 @@
 
 ## Posts
 
+- [Antes da produção, a revisão pegou um leilão que perdia o vencedor.](https://mzlabs.com.br/posts/2026-12-10-bastidores-semana-49/): MzLabs, 10/12/2026. Bastidores da fábrica, semana de 28/11 a 04/12.
 - [Até quando dá para manifestar essa nota fiscal?](https://mzlabs.com.br/tally-na-pratica/2026-12-10-tally-na-pratica/): Tally na Prática, 10/12/2026. Qual nota tem o prazo de manifestação mais próximo?
 - [A Allen AI lança o SPECTER3 para buscar patentes e artigos.](https://mzlabs.com.br/bancada-ia/2026-12-10-bancada-ia/): Bancada IA, 10/12/2026. A Allen AI lança o SPECTER3, modelos de embedding feitos para buscar artigos científicos e patentes.
 - [Recebeu a planilha de materiais? Diagnostique a base inteira.](https://mzlabs.com.br/tally-na-pratica/2026-12-09-tally-na-pratica/): Tally na Prática, 09/12/2026. Você recebeu uma planilha de materiais. Numa linha, só está escrito "peça diversa". Em outras, dois nomes parecidos podem ser do mesmo item. Por onde começa a revisão?
