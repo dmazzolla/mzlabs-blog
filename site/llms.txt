@@ -11,6 +11,7 @@
 
 ## Posts
 
+- [Reposição para dois armazéns. Na revisão, só um virou cotação.](https://mzlabs.com.br/posts/2026-12-12-bastidores-semana-50/): MzLabs, 12/12/2026. Bastidores da fábrica, semana de 05 a 11/12.
 - [Você pagaria R$ 250 a mais por um score maior no frete?](https://mzlabs.com.br/tally-na-pratica/2026-12-12-tally-na-pratica/): Tally na Prática, 12/12/2026. Qual transportadora leva a carga? O preço é só um dos critérios.
 - [Seu agente esquece as regras do projeto? A AWS lança o NeptuneMemory.](https://mzlabs.com.br/bancada-ia/2026-12-12-bancada-ia/): Bancada IA, 12/12/2026. A AWS lançou o NeptuneMemory, uma memória de código aberto que permite a agentes de IA consultar decisões anteriores do projeto.
 - [Leilão reverso ao vivo, com o relógio correndo.](https://mzlabs.com.br/tally-na-pratica/2026-12-11-tally-na-pratica/): Tally na Prática, 11/12/2026. Fornecedores disputando o preço na mesma sessão, com o relógio correndo.
