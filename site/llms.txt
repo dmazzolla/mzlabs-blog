@@ -11,6 +11,7 @@
 
 ## Posts
 
+- [Seu agente esquece as regras do projeto? A AWS lança o NeptuneMemory.](https://mzlabs.com.br/bancada-ia/2026-12-12-bancada-ia/): Bancada IA, 12/12/2026. A AWS lançou o NeptuneMemory, uma memória de código aberto que permite a agentes de IA consultar decisões anteriores do projeto.
 - [Leilão reverso ao vivo, com o relógio correndo.](https://mzlabs.com.br/tally-na-pratica/2026-12-11-tally-na-pratica/): Tally na Prática, 11/12/2026. Fornecedores disputando o preço na mesma sessão, com o relógio correndo.
 - [O Google Drive começa a liberar prévia interativa de HTML .](https://mzlabs.com.br/radar-ia/2026-12-11-radar-ia/): Radar IA, 11/12/2026. O Google Drive começou a liberar a prévia interativa de arquivos HTML na web. Veja essa e mais 3 notícias de IA para discutir com o seu time.
 - [Antes da produção, a revisão pegou um leilão que perdia o vencedor.](https://mzlabs.com.br/posts/2026-12-10-bastidores-semana-49/): MzLabs, 10/12/2026. Bastidores da fábrica, semana de 28/11 a 04/12.
