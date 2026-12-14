@@ -11,6 +11,7 @@
 
 ## Posts
 
+- [O GPT-6.3 Astra pode associar sons a ações no vídeo.](https://mzlabs.com.br/radar-ia/2026-12-14-radar-ia/): Radar IA, 14/12/2026. O GPT-6.3 Astra pode associar sons a ações no vídeo. Na inspeção, compare com as marcações da equipe.
 - [Com fila no balcão, é fácil pegar a correia errada.](https://mzlabs.com.br/tally-na-pratica/2026-12-13-tally-na-pratica/): Tally na Prática, 13/12/2026. A requisição pede uma correia A-38. Na prateleira, há outra quase igual. Com fila no balcão, é fácil pegar a errada.
 - [Conversa por voz no iPhone em modo avião.](https://mzlabs.com.br/bancada-ia/2026-12-13-bancada-ia/): Bancada IA, 13/12/2026. O autor do TensorFold mostrou uma conversa por voz com o Qwen4-35B-A3B num iPhone 16 Pro Max em modo avião. A Bancada IA traz como testar a prévia e mais três modelos abertos.
 - [Reposição para dois armazéns. Na revisão, só um virou cotação.](https://mzlabs.com.br/posts/2026-12-12-bastidores-semana-50/): MzLabs, 12/12/2026. Bastidores da fábrica, semana de 05 a 11/12.
