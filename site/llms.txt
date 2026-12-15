@@ -11,6 +11,7 @@
 
 ## Posts
 
+- [A DeepSeek abre os pesos do V4.1-Flash-1214.](https://mzlabs.com.br/bancada-ia/2026-12-15-bancada-ia/): Bancada IA, 15/12/2026. A DeepSeek abriu os pesos do V4.1-Flash-1214 sob licença MIT. O modelo recebe texto e imagem e atualiza as versões V4.1-Flash e V4.1-Flash-1017.
 - [Vieram 46 das 50 caixas?](https://mzlabs.com.br/tally-na-pratica/2026-12-14-tally-na-pratica/): Tally na Prática, 14/12/2026. Vieram 46 das 50 caixas de luvas? No Tally, a divergência registrada no recebimento vira uma reclamação pronta para o fornecedor.
 - [O GPT-6.3 Astra pode associar sons a ações no vídeo.](https://mzlabs.com.br/radar-ia/2026-12-14-radar-ia/): Radar IA, 14/12/2026. O GPT-6.3 Astra pode associar sons a ações no vídeo. Na inspeção, compare com as marcações da equipe.
 - [Com fila no balcão, é fácil pegar a correia errada.](https://mzlabs.com.br/tally-na-pratica/2026-12-13-tally-na-pratica/): Tally na Prática, 13/12/2026. A requisição pede uma correia A-38. Na prateleira, há outra quase igual. Com fila no balcão, é fácil pegar a errada.
