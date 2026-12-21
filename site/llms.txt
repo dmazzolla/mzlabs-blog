@@ -11,6 +11,7 @@
 
 ## Posts
 
+- [Material recebido. E agora, vai para onde?](https://mzlabs.com.br/tally-na-pratica/2026-12-16-tally-na-pratica/): Tally na Prática, 21/12/2026. A conferência terminou e o material está liberado. Se ninguém sabe o lugar dele, ele espera na área de recebimento, e cada pessoa guarda de um jeito.
 - [O pedido foi aprovado. Quem aprovou tinha permissão?](https://mzlabs.com.br/tally-na-pratica/2026-12-15-tally-na-pratica/): Tally na Prática, 15/12/2026. Pela regra de compras da empresa, só o gestor podia aprovar. Como conferir se a regra foi seguida?
 - [A DeepSeek abre os pesos do V4.1-Flash-1214.](https://mzlabs.com.br/bancada-ia/2026-12-15-bancada-ia/): Bancada IA, 15/12/2026. A DeepSeek abriu os pesos do V4.1-Flash-1214 sob licença MIT. O modelo recebe texto e imagem e atualiza as versões V4.1-Flash e V4.1-Flash-1017.
 - [Vieram 46 das 50 caixas?](https://mzlabs.com.br/tally-na-pratica/2026-12-14-tally-na-pratica/): Tally na Prática, 14/12/2026. Vieram 46 das 50 caixas de luvas? No Tally, a divergência registrada no recebimento vira uma reclamação pronta para o fornecedor.
