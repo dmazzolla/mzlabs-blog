@@ -11,6 +11,7 @@
 
 ## Posts
 
+- [A Mistral abriu os pesos do NemoChonk 95B Preview.](https://mzlabs.com.br/bancada-ia/2026-12-22-bancada-ia/): Bancada IA, 22/12/2026. A Mistral abriu os pesos do NemoChonk 95B Preview. Lê texto e imagem em uma H100 ou H200. Um teste possível é extrair dados de notas fiscais fictícias.
 - [Só tem a foto do item? O cadastro começa por ela.](https://mzlabs.com.br/tally-na-pratica/2026-12-21-tally-na-pratica/): Tally na Prática, 21/12/2026. O item já está na mão e nas fotos. O cadastro ainda não existe.
 - [A Anthropic lança o Claude Opus 5.6 e o Sonnet 5.6](https://mzlabs.com.br/radar-ia/2026-12-21-radar-ia/): Radar IA, 21/12/2026. A Anthropic lança o Claude Opus 5.6 e o Claude Sonnet 5.6. O Opus mantém o preço do Opus 5.5, e o Sonnet mantém o preço por token do Sonnet 5.5. E mais 3 notícias de IA.
 - [Material recebido. E agora, vai para onde?](https://mzlabs.com.br/tally-na-pratica/2026-12-16-tally-na-pratica/): Tally na Prática, 21/12/2026. A conferência terminou e o material está liberado. Se ninguém sabe o lugar dele, ele espera na área de recebimento, e cada pessoa guarda de um jeito.
