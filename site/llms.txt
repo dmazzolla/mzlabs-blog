@@ -11,6 +11,7 @@
 
 ## Posts
 
+- [A Meta lança o Muse Network .](https://mzlabs.com.br/radar-ia/2026-12-23-radar-ia/): Radar IA, 23/12/2026. A Meta lança o Muse Network: o seu Muse passa a combinar agenda e tarefas com o Muse de quem você conectar. E mais 3 notícias de IA para discutir com o seu time.
 - [Compra em dólar e hoje não tem boletim?](https://mzlabs.com.br/tally-na-pratica/2026-12-22-tally-na-pratica/): Tally na Prática, 22/12/2026. Comprou em dólar? O Tally faz a conversão pela PTAX de fechamento.
 - [A Mistral abriu os pesos do NemoChonk 95B Preview.](https://mzlabs.com.br/bancada-ia/2026-12-22-bancada-ia/): Bancada IA, 22/12/2026. A Mistral abriu os pesos do NemoChonk 95B Preview. Lê texto e imagem em uma H100 ou H200. Um teste possível é extrair dados de notas fiscais fictícias.
 - [Só tem a foto do item? O cadastro começa por ela.](https://mzlabs.com.br/tally-na-pratica/2026-12-21-tally-na-pratica/): Tally na Prática, 21/12/2026. O item já está na mão e nas fotos. O cadastro ainda não existe.
