@@ -11,6 +11,7 @@
 
 ## Posts
 
+- [A Liquid AI acelera o LFM3-1.7B no celular.](https://mzlabs.com.br/bancada-ia/2026-12-24-bancada-ia/): Bancada IA, 24/12/2026. A Liquid AI lançou drafters que aceleram o LFM3 no notebook e no celular. Segundo a empresa, o LFM3-1.7B ficou 4,5 vezes mais rápido num Galaxy S26 Ultra.
 - [Pedido de frete numa frase? A cotação sai preenchida.](https://mzlabs.com.br/tally-na-pratica/2026-12-23-tally-na-pratica/): Tally na Prática, 23/12/2026. O pedido de frete chegou numa frase solta? A cotação já sai preenchida.
 - [A Meta lança o Muse Network .](https://mzlabs.com.br/radar-ia/2026-12-23-radar-ia/): Radar IA, 23/12/2026. A Meta lança o Muse Network: o seu Muse passa a combinar agenda e tarefas com o Muse de quem você conectar. E mais 3 notícias de IA para discutir com o seu time.
 - [Compra em dólar e hoje não tem boletim?](https://mzlabs.com.br/tally-na-pratica/2026-12-22-tally-na-pratica/): Tally na Prática, 22/12/2026. Comprou em dólar? O Tally faz a conversão pela PTAX de fechamento.
