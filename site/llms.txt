@@ -11,6 +11,7 @@
 
 ## Posts
 
+- [A Tencent publica o Hy4.1-flash, que lê imagem e texto.](https://mzlabs.com.br/bancada-ia/2026-12-26-bancada-ia/): Bancada IA, 26/12/2026. Quanto do pedido de compra a IA consegue ler sem trocar quantidade e preço unitário?
 - [O preço caiu na negociação. Quanto disso ficou?](https://mzlabs.com.br/tally-na-pratica/2026-12-25-tally-na-pratica/): Tally na Prática, 25/12/2026. O preço caiu na negociação. Quanto desse desconto virou ganho de verdade?
 - [Empresas de segurança já recusam vítimas de ataques.](https://mzlabs.com.br/radar-ia/2026-12-25-radar-ia/): Radar IA, 25/12/2026. Empresas de segurança já recusam vítimas de ataques, segundo o TechCrunch e a CNBC. A IA acelera os ataques. E mais 2 notícias de IA para discutir com o seu time.
 - [O consumo de rolamentos subiu. A peça virou crítica?](https://mzlabs.com.br/tally-na-pratica/2026-12-24-tally-na-pratica/): Tally na Prática, 24/12/2026. Qual peça de manutenção pede mais cuidado? A IA sugere. Quem conhece a operação decide.
