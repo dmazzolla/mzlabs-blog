@@ -11,6 +11,7 @@
 
 ## Posts
 
+- [11 devoluções pela revisão em uma semana.](https://mzlabs.com.br/posts/2026-12-26-bastidores-semana-52/): MzLabs, 26/12/2026. Bastidores da fábrica, semana de 19 a 25/12.
 - [O sistema mostra 40 filtros. Você contou 36. E agora?](https://mzlabs.com.br/tally-na-pratica/2026-12-26-tally-na-pratica/): Tally na Prática, 26/12/2026. A contagem terminou. O sistema mostra 40 filtros de óleo e a equipe contou 36. De onde vem a diferença?
 - [A Tencent publica o Hy4.1-flash, que lê imagem e texto.](https://mzlabs.com.br/bancada-ia/2026-12-26-bancada-ia/): Bancada IA, 26/12/2026. Quanto do pedido de compra a IA consegue ler sem trocar quantidade e preço unitário?
 - [O preço caiu na negociação. Quanto disso ficou?](https://mzlabs.com.br/tally-na-pratica/2026-12-25-tally-na-pratica/): Tally na Prática, 25/12/2026. O preço caiu na negociação. Quanto desse desconto virou ganho de verdade?
