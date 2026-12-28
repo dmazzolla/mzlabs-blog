@@ -11,6 +11,7 @@
 
 ## Posts
 
+- [Hackers usam ferramenta de IA criada para proteger redes .](https://mzlabs.com.br/radar-ia/2026-12-28-radar-ia/): Radar IA, 28/12/2026. Segundo o BleepingComputer e a CNBC, hackers estão usando uma ferramenta de IA criada para proteger redes. O Google começou a liberar no Gemini proteções contra quebra de criptografia. E mais 1 notícia de IA para discutir com o seu time.
 - [Um material, três idiomas, a mesma descrição.](https://mzlabs.com.br/tally-na-pratica/2026-12-27-tally-na-pratica/): Tally na Prática, 27/12/2026. Um material, três idiomas, uma descrição só.
 - [Um navegador inteiro num arquivo de 26 MB.](https://mzlabs.com.br/bancada-ia/2026-12-27-bancada-ia/): Bancada IA, 27/12/2026. Um navegador inteiro num arquivo de 26 MB, sem Chromium dentro.
 - [11 devoluções pela revisão em uma semana.](https://mzlabs.com.br/posts/2026-12-26-bastidores-semana-52/): MzLabs, 26/12/2026. Bastidores da fábrica, semana de 19 a 25/12.
