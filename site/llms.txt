@@ -11,6 +11,7 @@
 
 ## Posts
 
+- [Material reprovado e separado. E agora?](https://mzlabs.com.br/tally-na-pratica/2026-12-29-tally-na-pratica/): Tally na Prática, 29/12/2026. Material reprovado na qualidade não pode ficar num canto sem destino.
 - [Segundo o projeto, o Bungee lançou 4 recibos em 27 passos.](https://mzlabs.com.br/bancada-ia/2026-12-29-bancada-ia/): Bancada IA, 29/12/2026. Um agente que faz a tarefa nos seus apps e anota cada passo para poder desfazer.
 - [CT-e só em PDF? A IA recupera o documento.](https://mzlabs.com.br/tally-na-pratica/2026-12-28-tally-na-pratica/): Tally na Prática, 28/12/2026. O CT-e veio só em PDF? Ou o XML não abre? A IA recupera o documento.
 - [Hackers usam ferramenta de IA criada para proteger redes .](https://mzlabs.com.br/radar-ia/2026-12-28-radar-ia/): Radar IA, 28/12/2026. Segundo o BleepingComputer e a CNBC, hackers estão usando uma ferramenta de IA criada para proteger redes. O Google começou a liberar no Gemini proteções contra quebra de criptografia. E mais 1 notícia de IA para discutir com o seu time.
