@@ -11,6 +11,7 @@
 
 ## Posts
 
+- [MiniCPM-o 5.5 ouve você enquanto executa a tarefa.](https://mzlabs.com.br/bancada-ia/2026-12-31-bancada-ia/): Bancada IA, 31/12/2026. Um modelo aberto que continua ouvindo enquanto executa uma tarefa. Segundo a OpenBMB, ele pode ajustar a ação se você mudar o pedido no meio da conversa. É o destaque da Bancada IA de hoje.
 - [Mãos ocupadas na conferência? Fale a observação.](https://mzlabs.com.br/tally-na-pratica/2026-12-30-tally-na-pratica/): Tally na Prática, 30/12/2026. No recebimento ou na contagem, sempre aparece algo para anotar: uma caixa amassada, uma etiqueta que não dá para ler. Parar tudo para digitar no meio da conferência atrasa a fila.
 - [Anthropic encerra teste de coleta no Claude Desktop](https://mzlabs.com.br/radar-ia/2026-12-30-radar-ia/): Radar IA, 30/12/2026. A Anthropic encerrou um teste que coletava dados de computadores pelo Claude Desktop. E mais 2 notícias de IA para discutir com o seu time.
 - [Material reprovado e separado. E agora?](https://mzlabs.com.br/tally-na-pratica/2026-12-29-tally-na-pratica/): Tally na Prática, 29/12/2026. Material reprovado na qualidade não pode ficar num canto sem destino.
