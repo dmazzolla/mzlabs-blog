@@ -11,6 +11,7 @@
 
 ## Posts
 
+- [A NSA pede pressa na troca de criptografia.](https://mzlabs.com.br/radar-ia/2027-01-01-radar-ia/): Radar IA, 01/01/2027. A NSA pede pressa na troca de criptografia. Na lista estão o DSA e alguns algoritmos de curvas elípticas. E o Kimi K3.2 Flash já está disponível no Amazon Bedrock. São 2 notícias de IA para discutir com o seu time.
 - [De onde vem o NCM que aparece no cadastro?](https://mzlabs.com.br/tally-na-pratica/2026-12-31-tally-na-pratica/): Tally na Prática, 31/12/2026. De onde vem o NCM que aparece no cadastro do material? Da descrição do item. E quem decide é quem cadastra.
 - [MiniCPM-o 5.5 ouve você enquanto executa a tarefa.](https://mzlabs.com.br/bancada-ia/2026-12-31-bancada-ia/): Bancada IA, 31/12/2026. Um modelo aberto que continua ouvindo enquanto executa uma tarefa. Segundo a OpenBMB, ele pode ajustar a ação se você mudar o pedido no meio da conversa. É o destaque da Bancada IA de hoje.
 - [Mãos ocupadas na conferência? Fale a observação.](https://mzlabs.com.br/tally-na-pratica/2026-12-30-tally-na-pratica/): Tally na Prática, 30/12/2026. No recebimento ou na contagem, sempre aparece algo para anotar: uma caixa amassada, uma etiqueta que não dá para ler. Parar tudo para digitar no meio da conferência atrasa a fila.
