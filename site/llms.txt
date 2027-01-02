@@ -11,6 +11,7 @@
 
 ## Posts
 
+- [O picgrep acha a imagem pelo que está escrito nela.](https://mzlabs.com.br/bancada-ia/2027-01-02-bancada-ia/): Bancada IA, 02/01/2027. Ache a imagem pelo que está escrito nela, direto no seu computador.
 - [Quem marca o horário da doca? O fornecedor também.](https://mzlabs.com.br/tally-na-pratica/2027-01-01-tally-na-pratica/): Tally na Prática, 01/01/2027. Quem marca o horário da doca? No Tally, o fornecedor também pode agendar.
 - [A NSA pede pressa na troca de criptografia.](https://mzlabs.com.br/radar-ia/2027-01-01-radar-ia/): Radar IA, 01/01/2027. A NSA pede pressa na troca de criptografia. Na lista estão o DSA e alguns algoritmos de curvas elípticas. E o Kimi K3.2 Flash já está disponível no Amazon Bedrock. São 2 notícias de IA para discutir com o seu time.
 - [De onde vem o NCM que aparece no cadastro?](https://mzlabs.com.br/tally-na-pratica/2026-12-31-tally-na-pratica/): Tally na Prática, 31/12/2026. De onde vem o NCM que aparece no cadastro do material? Da descrição do item. E quem decide é quem cadastra.
